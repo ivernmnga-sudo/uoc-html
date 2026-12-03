@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="ca">
 <head>
@@ -5,8 +6,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Receptes de cuina casolana catalana, explicades pas a pas.">
   <title>Inici · Cuina de casa</title>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
   <link rel="stylesheet" href="scss/main.scss">
 </head>
+
 <body>
   <a class="skip-link" href="#contingut">Salta al contingut</a>
 
@@ -23,21 +26,176 @@
   </header>
 
   <main id="contingut">
-    <h1>Cuina de casa</h1>
 
-    <p>
-      Receptes de cuina casolana de tota la vida, explicades pas a pas
-      i pensades per fer a casa sense complicacions. Plats de temporada,
-      productes de proximitat i el gust de sempre.
-    </p>
+    <section class="hero">
 
-    <a href="/categoria/">Veure totes les receptes</a>
+      <div class="hero-text">
+        <p class="etiqueta">Tradició i proximitat</p>
+
+        <h1>Cuina de casa</h1>
+
+        <p>
+          Receptes de cuina casolana de tota la vida,
+          explicades pas a pas i pensades per fer a casa
+          sense complicacions. Plats de temporada,
+          productes de proximitat i el gust de sempre.
+        </p>
+
+        <a class="boto" href="/categoria/">
+          Veure totes les receptes
+        </a>
+      </div>
+
+      <!-- SVG original animat mitjançant CSS -->
+
+      <div class="hero-illustracio">
+
+        <svg
+          class="olla-svg"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 320 280"
+          aria-hidden="true"
+          focusable="false">
+
+          <circle
+            cx="160"
+            cy="140"
+            r="125"
+            fill="#f3e5d5"/>
+
+          <!-- Vapor -->
+
+          <g
+            fill="none"
+            stroke="#925b40"
+            stroke-width="7"
+            stroke-linecap="round">
+
+            <path
+              class="vapor vapor-1"
+              d="M110 100 C85 80 135 65 110 40"/>
+
+            <path
+              class="vapor vapor-2"
+              d="M160 90 C135 70 185 55 160 30"/>
+
+            <path
+              class="vapor vapor-3"
+              d="M210 100 C185 80 235 65 210 40"/>
+
+          </g>
+
+          <!-- Ombra -->
+
+          <ellipse
+            cx="160"
+            cy="240"
+            rx="100"
+            ry="12"
+            fill="#dfc5ae"/>
+
+          <!-- Nanses -->
+
+          <rect
+            x="35"
+            y="150"
+            width="45"
+            height="22"
+            rx="11"
+            fill="#74352a"/>
+
+          <rect
+            x="240"
+            y="150"
+            width="45"
+            height="22"
+            rx="11"
+            fill="#74352a"/>
+
+          <!-- Cos de l'olla -->
+
+          <path
+            d="M70 135 H250 V195
+               Q250 230 215 230
+               H105 Q70 230 70 195 Z"
+            fill="#b3261e"/>
+
+          <path
+            d="M90 155 V192 Q90 210 110 210"
+            fill="none"
+            stroke="#e8987d"
+            stroke-width="7"
+            stroke-linecap="round"/>
+
+          <!-- Tapa -->
+
+          <g class="tapa">
+
+            <path
+              d="M65 135 Q160 100 255 135 Z"
+              fill="#74352a"/>
+
+            <rect
+              x="140"
+              y="105"
+              width="40"
+              height="14"
+              rx="7"
+              fill="#74352a"/>
+
+          </g>
+
+        </svg>
+
+      </div>
+
+    </section>
+
+    <!-- Imatge amb retall complex mitjançant clip-path -->
+
+    <section class="presentacio">
+
+      <div class="presentacio-imatge">
+
+        <img
+          class="imatge-retallada"
+          src="img/optimized/fideua-800.webp"
+          srcset="
+            img/optimized/fideua-400.webp 400w,
+            img/optimized/fideua-800.webp 800w,
+            img/optimized/fideua-1200.webp 1200w,
+            img/optimized/fideua-1600.webp 1600w"
+          sizes="
+            (min-width: 60rem) 448px,
+            (min-width: 48rem) calc(50vw - 2rem),
+            calc(100vw - 2rem)"
+          alt="Fideuà tradicional amb gambes"
+          loading="lazy"
+          decoding="async">
+
+      </div>
+
+      <div class="presentacio-text">
+
+        <h2>El gust de sempre</h2>
+
+        <p>
+          Descobreix els plats més representatius de la
+          nostra gastronomia i aprèn a preparar-los
+          amb ingredients senzills i de proximitat.
+        </p>
+
+        <a href="/categoria/">Descobreix les receptes</a>
+
+      </div>
+
+    </section>
+
   </main>
 
   <footer>
-    <p>© 2026 Ivern Mongay Martinez · PAC 1 UOC</p>
+    <p>© 2026 Ivern Mongay Martinez · PAC 2 UOC</p>
   </footer>
 
-  <script type="module" src="./js/main.js"></script>
 </body>
 </html>

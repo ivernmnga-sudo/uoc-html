@@ -1,0 +1,488 @@
+[
+  {
+    "imatge": "calcots.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 400,
+    "originalKB": "947.64",
+    "optimitzatKB": "31.35",
+    "reduccio": "96.69%"
+  },
+  {
+    "imatge": "calcots.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 800,
+    "originalKB": "947.64",
+    "optimitzatKB": "90.28",
+    "reduccio": "90.47%"
+  },
+  {
+    "imatge": "calcots.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1181,
+    "originalKB": "947.64",
+    "optimitzatKB": "159.26",
+    "reduccio": "83.19%"
+  },
+  {
+    "imatge": "crema-canyella.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 400,
+    "originalKB": "3047.88",
+    "optimitzatKB": "7.06",
+    "reduccio": "99.77%"
+  },
+  {
+    "imatge": "crema-canyella.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 800,
+    "originalKB": "3047.88",
+    "optimitzatKB": "21.19",
+    "reduccio": "99.30%"
+  },
+  {
+    "imatge": "crema-canyella.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1200,
+    "originalKB": "3047.88",
+    "optimitzatKB": "40.38",
+    "reduccio": "98.68%"
+  },
+  {
+    "imatge": "crema-canyella.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1600,
+    "originalKB": "3047.88",
+    "optimitzatKB": "63.47",
+    "reduccio": "97.92%"
+  },
+  {
+    "imatge": "crema-catalana.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 400,
+    "originalKB": "7455.00",
+    "optimitzatKB": "10.99",
+    "reduccio": "99.85%"
+  },
+  {
+    "imatge": "crema-catalana.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 800,
+    "originalKB": "7455.00",
+    "optimitzatKB": "30.19",
+    "reduccio": "99.60%"
+  },
+  {
+    "imatge": "crema-catalana.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1200,
+    "originalKB": "7455.00",
+    "optimitzatKB": "54.28",
+    "reduccio": "99.27%"
+  },
+  {
+    "imatge": "crema-catalana.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1600,
+    "originalKB": "7455.00",
+    "optimitzatKB": "79.45",
+    "reduccio": "98.93%"
+  },
+  {
+    "imatge": "crema-cremant.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 400,
+    "originalKB": "537.94",
+    "optimitzatKB": "50.41",
+    "reduccio": "90.63%"
+  },
+  {
+    "imatge": "crema-cremant.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 800,
+    "originalKB": "537.94",
+    "optimitzatKB": "165.15",
+    "reduccio": "69.30%"
+  },
+  {
+    "imatge": "crema-cremant.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1200,
+    "originalKB": "537.94",
+    "optimitzatKB": "295.84",
+    "reduccio": "45.01%"
+  },
+  {
+    "imatge": "crema-cremant.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1280,
+    "originalKB": "537.94",
+    "optimitzatKB": "331.30",
+    "reduccio": "38.41%"
+  },
+  {
+    "imatge": "crema-escriptori.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 400,
+    "originalKB": "2279.02",
+    "optimitzatKB": "10.39",
+    "reduccio": "99.54%"
+  },
+  {
+    "imatge": "crema-escriptori.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 800,
+    "originalKB": "2279.02",
+    "optimitzatKB": "28.88",
+    "reduccio": "98.73%"
+  },
+  {
+    "imatge": "crema-escriptori.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1200,
+    "originalKB": "2279.02",
+    "optimitzatKB": "51.53",
+    "reduccio": "97.74%"
+  },
+  {
+    "imatge": "crema-escriptori.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1600,
+    "originalKB": "2279.02",
+    "optimitzatKB": "75.44",
+    "reduccio": "96.69%"
+  },
+  {
+    "imatge": "crema-mobil.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 400,
+    "originalKB": "1933.80",
+    "optimitzatKB": "16.96",
+    "reduccio": "99.12%"
+  },
+  {
+    "imatge": "crema-mobil.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 800,
+    "originalKB": "1933.80",
+    "optimitzatKB": "47.10",
+    "reduccio": "97.56%"
+  },
+  {
+    "imatge": "crema-mobil.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1200,
+    "originalKB": "1933.80",
+    "optimitzatKB": "80.66",
+    "reduccio": "95.83%"
+  },
+  {
+    "imatge": "crema-mobil.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1600,
+    "originalKB": "1933.80",
+    "optimitzatKB": "122.09",
+    "reduccio": "93.69%"
+  },
+  {
+    "imatge": "crema-ous.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 400,
+    "originalKB": "477.56",
+    "optimitzatKB": "5.74",
+    "reduccio": "98.80%"
+  },
+  {
+    "imatge": "crema-ous.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 800,
+    "originalKB": "477.56",
+    "optimitzatKB": "14.99",
+    "reduccio": "96.86%"
+  },
+  {
+    "imatge": "crema-ous.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1200,
+    "originalKB": "477.56",
+    "optimitzatKB": "24.82",
+    "reduccio": "94.80%"
+  },
+  {
+    "imatge": "crema-ous.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1280,
+    "originalKB": "477.56",
+    "optimitzatKB": "26.95",
+    "reduccio": "94.36%"
+  },
+  {
+    "imatge": "escalivada.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 400,
+    "originalKB": "769.44",
+    "optimitzatKB": "19.92",
+    "reduccio": "97.41%"
+  },
+  {
+    "imatge": "escalivada.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 800,
+    "originalKB": "769.44",
+    "optimitzatKB": "56.23",
+    "reduccio": "92.69%"
+  },
+  {
+    "imatge": "escalivada.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1200,
+    "originalKB": "769.44",
+    "optimitzatKB": "93.72",
+    "reduccio": "87.82%"
+  },
+  {
+    "imatge": "escalivada.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1600,
+    "originalKB": "769.44",
+    "optimitzatKB": "133.67",
+    "reduccio": "82.63%"
+  },
+  {
+    "imatge": "fideua-allioli.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 400,
+    "originalKB": "88.56",
+    "optimitzatKB": "10.48",
+    "reduccio": "88.16%"
+  },
+  {
+    "imatge": "fideua-allioli.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 800,
+    "originalKB": "88.56",
+    "optimitzatKB": "28.12",
+    "reduccio": "68.25%"
+  },
+  {
+    "imatge": "fideua-allioli.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 921,
+    "originalKB": "88.56",
+    "optimitzatKB": "35.23",
+    "reduccio": "60.22%"
+  },
+  {
+    "imatge": "fideua-escriptori.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 400,
+    "originalKB": "1912.67",
+    "optimitzatKB": "29.45",
+    "reduccio": "98.46%"
+  },
+  {
+    "imatge": "fideua-escriptori.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 800,
+    "originalKB": "1912.67",
+    "optimitzatKB": "86.45",
+    "reduccio": "95.48%"
+  },
+  {
+    "imatge": "fideua-escriptori.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1200,
+    "originalKB": "1912.67",
+    "optimitzatKB": "156.30",
+    "reduccio": "91.83%"
+  },
+  {
+    "imatge": "fideua-escriptori.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1600,
+    "originalKB": "1912.67",
+    "optimitzatKB": "230.21",
+    "reduccio": "87.96%"
+  },
+  {
+    "imatge": "fideua-fideus.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 400,
+    "originalKB": "2119.34",
+    "optimitzatKB": "38.61",
+    "reduccio": "98.18%"
+  },
+  {
+    "imatge": "fideua-fideus.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 800,
+    "originalKB": "2119.34",
+    "optimitzatKB": "91.19",
+    "reduccio": "95.70%"
+  },
+  {
+    "imatge": "fideua-fideus.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1200,
+    "originalKB": "2119.34",
+    "optimitzatKB": "169.00",
+    "reduccio": "92.03%"
+  },
+  {
+    "imatge": "fideua-fideus.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1600,
+    "originalKB": "2119.34",
+    "optimitzatKB": "308.69",
+    "reduccio": "85.43%"
+  },
+  {
+    "imatge": "fideua-gambes.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 400,
+    "originalKB": "2062.32",
+    "optimitzatKB": "13.84",
+    "reduccio": "99.33%"
+  },
+  {
+    "imatge": "fideua-gambes.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 800,
+    "originalKB": "2062.32",
+    "optimitzatKB": "36.45",
+    "reduccio": "98.23%"
+  },
+  {
+    "imatge": "fideua-gambes.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1200,
+    "originalKB": "2062.32",
+    "optimitzatKB": "68.24",
+    "reduccio": "96.69%"
+  },
+  {
+    "imatge": "fideua-gambes.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1600,
+    "originalKB": "2062.32",
+    "optimitzatKB": "97.59",
+    "reduccio": "95.27%"
+  },
+  {
+    "imatge": "fideua-mobil.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 400,
+    "originalKB": "1598.96",
+    "optimitzatKB": "51.53",
+    "reduccio": "96.78%"
+  },
+  {
+    "imatge": "fideua-mobil.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 800,
+    "originalKB": "1598.96",
+    "optimitzatKB": "141.45",
+    "reduccio": "91.15%"
+  },
+  {
+    "imatge": "fideua-mobil.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1200,
+    "originalKB": "1598.96",
+    "optimitzatKB": "237.41",
+    "reduccio": "85.15%"
+  },
+  {
+    "imatge": "fideua-mobil.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1600,
+    "originalKB": "1598.96",
+    "optimitzatKB": "332.79",
+    "reduccio": "79.19%"
+  },
+  {
+    "imatge": "fideua.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 400,
+    "originalKB": "4980.47",
+    "optimitzatKB": "31.29",
+    "reduccio": "99.37%"
+  },
+  {
+    "imatge": "fideua.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 800,
+    "originalKB": "4980.47",
+    "optimitzatKB": "94.37",
+    "reduccio": "98.11%"
+  },
+  {
+    "imatge": "fideua.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1200,
+    "originalKB": "4980.47",
+    "optimitzatKB": "172.18",
+    "reduccio": "96.54%"
+  },
+  {
+    "imatge": "fideua.jpg",
+    "formatOriginal": ".jpg",
+    "formatNou": "WebP",
+    "amplada": 1600,
+    "originalKB": "4980.47",
+    "optimitzatKB": "254.06",
+    "reduccio": "94.90%"
+  }
+]

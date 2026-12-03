@@ -22,7 +22,8 @@
   "devDependencies": {
     "@parcel/transformer-sass": "^2.16.4",
     "parcel": "^2.16.4",
-    "sass": "^1.107.0"
+    "sass": "^1.107.0",
+    "sharp": "0.33.5"
   },
   "dependencies": {
     "glightbox": "^3.3.1"

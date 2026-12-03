@@ -6,18 +6,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Aprèn a preparar una crema catalana casolana amb canyella, llimona i sucre cremat.">
   <title>Crema catalana · Cuina de casa</title>
+  <link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
   <link rel="stylesheet" href="../scss/main.scss">
 </head>
-<script type="module" src="../js/main.js"></script>
+
 <body>
   <a class="skip-link" href="#contingut">Salta al contingut</a>
 
   <header>
     <a href="/">Cuina de casa</a>
+
     <nav aria-label="Principal">
       <ul>
         <li><a href="/">Inici</a></li>
-        <li><a href="/categoria/" aria-current="page">Receptes</a></li>
+        <li><a href="/categoria/">Receptes</a></li>
         <li><a href="/links/">Fonts</a></li>
       </ul>
     </nav>
@@ -25,63 +27,164 @@
 
   <main id="contingut">
     <article>
+
       <h1>Crema catalana</h1>
 
-      <img src="../img/crema-catalana.jpg"
-           alt="Cassoleta de crema catalana amb una capa de sucre cremat">
+      <!-- Direcció d'art: imatge diferent segons la pantalla -->
+
+      <picture class="imatge-destacada">
+
+        <source
+          media="(min-width: 48rem)"
+          type="image/webp"
+          srcset="
+            ../img/optimized/crema-escriptori-800.webp 800w,
+            ../img/optimized/crema-escriptori-1200.webp 1200w,
+            ../img/optimized/crema-escriptori-1600.webp 1600w"
+          sizes="(min-width: 60rem) 928px, calc(100vw - 2rem)">
+
+        <source
+          media="(max-width: 47.99rem)"
+          type="image/webp"
+          srcset="
+            ../img/optimized/crema-mobil-400.webp 400w,
+            ../img/optimized/crema-mobil-800.webp 800w,
+            ../img/optimized/crema-mobil-1200.webp 1200w,
+            ../img/optimized/crema-mobil-1600.webp 1600w"
+          sizes="calc(100vw - 2rem)">
+
+        <img
+          src="../img/optimized/crema-catalana-800.webp"
+          alt="Cassoleta de crema catalana amb una capa de sucre cremat"
+          fetchpriority="high">
+
+      </picture>
 
       <section>
         <h2>Història</h2>
+
         <p>La crema catalana és una de les postres més tradicionals de la cuina catalana. S'elabora amb llet, rovells d'ou, sucre i midó, i s'aromatitza habitualment amb canyella i pell de llimona. La seva característica més coneguda és la capa de sucre caramel·litzat que es crema just abans de servir-la.</p>
       </section>
 
       <section>
         <h2>Ingredients</h2>
+
         <p>Per a quatre persones calen un litre de llet, sis rovells d'ou, 200 g de sucre, 40 g de midó de blat de moro, una branca de canyella i la pell d'una llimona. També cal una mica més de sucre per caramel·litzar la superfície.</p>
       </section>
 
       <section>
         <h2>Elaboració</h2>
+
         <p>S'escalfa la llet amb la branca de canyella i la pell de llimona, sense que arribi a bullir. En un recipient a part, es barregen els rovells amb el sucre i el midó. S'hi incorpora a poc a poc la llet colada i es torna a posar la barreja al foc, remenant constantment fins que espesseixi. Es reparteix en cassoletes, es deixa refredar i es guarda a la nevera. Just abans de servir, s'hi escampa sucre per sobre i es crema fins a obtenir una capa fina i cruixent.</p>
       </section>
 
       <section>
-  
-<h2>Fotos</h2>
+        <h2>Fotos</h2>
 
-  <div class="fotos">
-    <figure>
-  <a href="../img/crema-ous.jpg" class="glightbox">
-    <img src="../img/crema-ous.jpg" alt="Rovells d'ou en un bol">
-  </a>
-  <figcaption>Rovells d'ou</figcaption>
-</figure>
+        <div class="fotos">
 
-<figure>
-  <a href="../img/crema-canyella.jpg" class="glightbox">
-    <img src="../img/crema-canyella.jpg" alt="Canyella en branca i en pols">
-  </a>
-  <figcaption>Canyella</figcaption>
-</figure>
+          <figure>
+            <a
+              href="../img/optimized/crema-ous-1280.webp"
+              class="glightbox"
+              data-gallery="crema">
 
-<figure>
-  <a href="../img/crema-cremant.jpg" class="glightbox">
-    <img src="../img/crema-cremant.jpg" alt="Bufador cremant el sucre d'una crema">
-  </a>
-  <figcaption>Cremant el sucre</figcaption>
-</figure>
-  </div>
-</section>
+              <img
+                src="../img/optimized/crema-ous-400.webp"
+                srcset="
+                  ../img/optimized/crema-ous-400.webp 400w,
+                  ../img/optimized/crema-ous-800.webp 800w,
+                  ../img/optimized/crema-ous-1200.webp 1200w,
+                  ../img/optimized/crema-ous-1280.webp 1280w"
+                sizes="
+                  (min-width: 60rem) 299px,
+                  (min-width: 48rem) calc((100vw - 4rem) / 3),
+                  calc(100vw - 2rem)"
+                alt="Rovells d'ou en un bol"
+                loading="lazy"
+                decoding="async">
+
+            </a>
+
+            <figcaption>Rovells d'ou</figcaption>
+          </figure>
+
+          <figure>
+            <a
+              href="../img/optimized/crema-canyella-1600.webp"
+              class="glightbox"
+              data-gallery="crema">
+
+              <img
+                src="../img/optimized/crema-canyella-400.webp"
+                srcset="
+                  ../img/optimized/crema-canyella-400.webp 400w,
+                  ../img/optimized/crema-canyella-800.webp 800w,
+                  ../img/optimized/crema-canyella-1200.webp 1200w,
+                  ../img/optimized/crema-canyella-1600.webp 1600w"
+                sizes="
+                  (min-width: 60rem) 299px,
+                  (min-width: 48rem) calc((100vw - 4rem) / 3),
+                  calc(100vw - 2rem)"
+                alt="Canyella en branca i en pols"
+                loading="lazy"
+                decoding="async">
+
+            </a>
+
+            <figcaption>Canyella</figcaption>
+          </figure>
+
+          <!-- Imatge responsive amb descriptors de densitat -->
+
+          <figure>
+            <a
+              href="../img/optimized/crema-cremant-1280.webp"
+              class="glightbox"
+              data-gallery="crema">
+
+              <img
+                class="imatge-densitat"
+                src="../img/optimized/crema-cremant-400.webp"
+                srcset="
+                  ../img/optimized/crema-cremant-400.webp 1x,
+                  ../img/optimized/crema-cremant-800.webp 2x"
+                alt="Bufador cremant el sucre d'una crema catalana"
+                loading="lazy"
+                decoding="async">
+
+            </a>
+
+            <figcaption>Cremant el sucre</figcaption>
+          </figure>
+
+        </div>
+      </section>
 
       <section>
         <h2>Vídeo</h2>
-        <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/WneHToW3v5I?si=tlYZc-9MvdUUaG8Z" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube-nocookie.com/embed/WneHToW3v5I?si=tlYZc-9MvdUUaG8Z"
+          title="Vídeo sobre la preparació de la crema catalana"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+
       </section>
+
     </article>
   </main>
 
   <footer>
-    <p>© 2026 Ivern Mongay Martinez · PAC 1 UOC</p>
+    <p>© 2026 Ivern Mongay Martinez · PAC 2 UOC</p>
   </footer>
+
+  <script type="module" src="../js/main.js"></script>
+
 </body>
 </html>

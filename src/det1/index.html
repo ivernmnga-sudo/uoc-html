@@ -6,18 +6,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Aprèn a preparar una fideuà casolana amb sípia, gambes i allioli.">
   <title>Fideuà · Cuina de casa</title>
+  <link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
   <link rel="stylesheet" href="../scss/main.scss">
 </head>
-<script type="module" src="../js/main.js"></script>
+
 <body>
   <a class="skip-link" href="#contingut">Salta al contingut</a>
 
   <header>
     <a href="/">Cuina de casa</a>
+
     <nav aria-label="Principal">
       <ul>
         <li><a href="/">Inici</a></li>
-        <li><a href="/categoria/" aria-current="page">Receptes</a></li>
+        <li><a href="/categoria/">Receptes</a></li>
         <li><a href="/links/">Fonts</a></li>
       </ul>
     </nav>
@@ -25,61 +27,163 @@
 
   <main id="contingut">
     <article>
+
       <h1>Fideuà</h1>
 
-      <img src="../img/fideua.jpg"
-           alt="Paella de fideus torrats amb gambes i sípia acabada de cuinar">
+
+      <picture class="imatge-destacada">
+
+        <source
+          media="(min-width: 48rem)"
+          type="image/webp"
+          srcset="
+            ../img/optimized/fideua-escriptori-800.webp 800w,
+            ../img/optimized/fideua-escriptori-1200.webp 1200w,
+            ../img/optimized/fideua-escriptori-1600.webp 1600w"
+          sizes="(min-width: 60rem) 928px, calc(100vw - 2rem)">
+
+        <source
+          media="(max-width: 47.99rem)"
+          type="image/webp"
+          srcset="
+            ../img/optimized/fideua-mobil-400.webp 400w,
+            ../img/optimized/fideua-mobil-800.webp 800w,
+            ../img/optimized/fideua-mobil-1200.webp 1200w,
+            ../img/optimized/fideua-mobil-1600.webp 1600w"
+          sizes="calc(100vw - 2rem)">
+
+        <img
+          src="../img/optimized/fideua-800.webp"
+          alt="Paella de fideus torrats amb gambes i sípia acabada de cuinar"
+          fetchpriority="high">
+
+      </picture>
 
       <section>
         <h2>Història</h2>
+
         <p>La fideuà és un plat mariner de la costa mediterrània, nascut a Gandia, que segueix la lògica de la paella però substitueix l'arròs per fideus curts i gruixuts. El secret és un fumet de peix intens i uns fideus ben torrats abans de coure'ls.</p>
       </section>
 
       <section>
         <h2>Ingredients</h2>
+
         <p>Per a quatre persones calen 400 g de fideus del número 2, 300 g de sípia, 12 gambes, un tomàquet madur ratllat, dos grans d'all, un litre de fumet de peix, oli d'oliva, pebre vermell dolç i sal. Per acompanyar-la, un bon allioli.</p>
       </section>
 
       <section>
         <h2>Elaboració</h2>
+
         <p>Es sofregeixen les gambes i es reserven. A la mateixa paella es fan la sípia, l'all i el tomàquet, i s'hi afegeix el pebre vermell. S'hi tiren els fideus, es torren un parell de minuts i es cobreixen amb el fumet calent. Es cou a foc viu uns deu minuts, es tornen a posar les gambes i es deixa reposar abans de servir.</p>
       </section>
 
       <section>
         <h2>Fotos</h2>
+
         <div class="fotos">
-         <figure>
-  <a href="../img/fideua-gambes.jpg" class="glightbox">
-    <img src="../img/fideua-gambes.jpg" alt="Gambes crues i sípia fresca preparades per cuinar">
-  </a>
-  <figcaption>Gambes i sípia fresques</figcaption>
-</figure>
 
-<figure>
-  <a href="../img/fideua-fideus.jpg" class="glightbox">
-    <img src="../img/fideua-fideus.jpg" alt="Fideus curts i gruixuts del número 2 abans de torrar-los">
-  </a>
-  <figcaption>Fideus del número 2</figcaption>
-</figure>
 
-<figure>
-  <a href="../img/fideua-allioli.jpg" class="glightbox">
-    <img src="../img/fideua-allioli.jpg" alt="Bol petit amb allioli casolà de textura cremosa">
-  </a>
-  <figcaption>Allioli casolà</figcaption>
-</figure>
+          <figure>
+            <a
+              href="../img/optimized/fideua-gambes-1600.webp"
+              class="glightbox"
+              data-gallery="fideua">
+
+              <img
+                src="../img/optimized/fideua-gambes-400.webp"
+                srcset="
+                  ../img/optimized/fideua-gambes-400.webp 400w,
+                  ../img/optimized/fideua-gambes-800.webp 800w,
+                  ../img/optimized/fideua-gambes-1200.webp 1200w,
+                  ../img/optimized/fideua-gambes-1600.webp 1600w"
+                sizes="
+                  (min-width: 60rem) 299px,
+                  (min-width: 48rem) calc((100vw - 4rem) / 3),
+                  calc(100vw - 2rem)"
+                alt="Gambes crues i sípia fresca preparades per cuinar"
+                loading="lazy"
+                decoding="async">
+
+            </a>
+
+            <figcaption>Gambes i sípia fresques</figcaption>
+          </figure>
+
+          <figure>
+            <a
+              href="../img/optimized/fideua-fideus-1600.webp"
+              class="glightbox"
+              data-gallery="fideua">
+
+              <img
+                src="../img/optimized/fideua-fideus-400.webp"
+                srcset="
+                  ../img/optimized/fideua-fideus-400.webp 400w,
+                  ../img/optimized/fideua-fideus-800.webp 800w,
+                  ../img/optimized/fideua-fideus-1200.webp 1200w,
+                  ../img/optimized/fideua-fideus-1600.webp 1600w"
+                sizes="
+                  (min-width: 60rem) 299px,
+                  (min-width: 48rem) calc((100vw - 4rem) / 3),
+                  calc(100vw - 2rem)"
+                alt="Fideus curts i gruixuts del número 2 abans de torrar-los"
+                loading="lazy"
+                decoding="async">
+
+            </a>
+
+            <figcaption>Fideus del número 2</figcaption>
+          </figure>
+
+
+          <figure>
+            <a
+              href="../img/optimized/fideua-allioli-921.webp"
+              class="glightbox"
+              data-gallery="fideua">
+
+              <img
+                class="imatge-densitat"
+                src="../img/optimized/fideua-allioli-400.webp"
+                srcset="
+                  ../img/optimized/fideua-allioli-400.webp 1x,
+                  ../img/optimized/fideua-allioli-800.webp 2x"
+                alt="Bol petit amb allioli casolà de textura cremosa"
+                loading="lazy"
+                decoding="async">
+
+            </a>
+
+            <figcaption>Allioli casolà</figcaption>
+          </figure>
+
         </div>
       </section>
 
       <section>
         <h2>Vídeo</h2>
-        <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/_q1UCKC4ieY?si=zEDVgBahmSLJGFkG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube-nocookie.com/embed/_q1UCKC4ieY?si=zEDVgBahmSLJGFkG"
+          title="Vídeo sobre la preparació de la fideuà"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+
       </section>
+
     </article>
   </main>
 
   <footer>
-    <p>© 2026 Ivern Mongay Martinez · PAC 1 UOC</p>
+    <p>© 2026 Ivern Mongay Martinez · PAC 2 UOC</p>
   </footer>
+
+  <script type="module" src="../js/main.js"></script>
+
 </body>
 </html>
